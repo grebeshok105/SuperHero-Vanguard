@@ -1,3 +1,23 @@
 {
-  "itemGroup.powerborne.main": "SuperHero Vanguard"
+  "itemGroup.powerborne.main": "Powerborne: Thor",
+  "item.powerborne.mjolnir": "Mjolnir",
+  "item.powerborne.thor_suit": "Thor Suit",
+  "item.powerborne.uru_ingot": "Uru Ingot",
+  "item.powerborne.raw_uru": "Raw Uru",
+  "block.powerborne.uru_ore": "Uru Ore",
+  "block.powerborne.uru_block": "Uru Block",
+  "block.powerborne.raw_uru_block": "Raw Uru Block",
+  "key.categories.powerborne": "Powerborne",
+  "key.powerborne.thor_radial_menu": "Thor Ability Wheel",
+  "ability.powerborne.thor.throw_mjolnir": "Throw Mjolnir",
+  "ability.powerborne.thor.call_mjolnir": "Call Mjolnir",
+  "ability.powerborne.thor.lightning_charge": "Charge Lightning",
+  "ability.powerborne.thor.lightning_blast": "Lightning Blast",
+  "ability.powerborne.thor.lightning_burst": "Lightning Burst",
+  "ability.powerborne.thor.chain_lightning": "Chain Lightning",
+  "ability.powerborne.thor.mjolnir_vortex": "Mjolnir Vortex",
+  "ability.powerborne.thor.thunder_jump": "Thunder Jump",
+  "ability.powerborne.thor.flight": "Flight Toggle",
+  "ability.powerborne.thor.god_mode": "God Mode",
+  "message.powerborne.thor.required": "Equip Thor Suit to use Thor abilities"
 }

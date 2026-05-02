@@ -1,0 +1,23 @@
+{
+  "itemGroup.powerborne.main": "Powerborne: Тор",
+  "item.powerborne.mjolnir": "Мьёльнир",
+  "item.powerborne.thor_suit": "Костюм Тора",
+  "item.powerborne.uru_ingot": "Слиток Уру",
+  "item.powerborne.raw_uru": "Сырой Уру",
+  "block.powerborne.uru_ore": "Руда Уру",
+  "block.powerborne.uru_block": "Блок Уру",
+  "block.powerborne.raw_uru_block": "Блок сырого Уру",
+  "key.categories.powerborne": "Powerborne",
+  "key.powerborne.thor_radial_menu": "Колесо способностей Тора",
+  "ability.powerborne.thor.throw_mjolnir": "Бросить Мьёльнир",
+  "ability.powerborne.thor.call_mjolnir": "Позвать Мьёльнир",
+  "ability.powerborne.thor.lightning_charge": "Заряд молнии",
+  "ability.powerborne.thor.lightning_blast": "Удар молнией",
+  "ability.powerborne.thor.lightning_burst": "Всплеск молнии",
+  "ability.powerborne.thor.chain_lightning": "Цепная молния",
+  "ability.powerborne.thor.mjolnir_vortex": "Вихрь Мьёльнира",
+  "ability.powerborne.thor.thunder_jump": "Громовой прыжок",
+  "ability.powerborne.thor.flight": "Полёт",
+  "ability.powerborne.thor.god_mode": "Режим бога",
+  "message.powerborne.thor.required": "Надень костюм Тора для способностей"
+}

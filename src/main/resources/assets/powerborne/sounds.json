@@ -1,0 +1,26 @@
+{
+  "mjolnir_throw": {
+    "sounds": ["powerborne:mjolnir_throw1"]
+  },
+  "mjolnir_catch": {
+    "sounds": ["powerborne:mjolnir_catch", "powerborne:mjolnir_catch2"]
+  },
+  "mjolnir_grab": {
+    "sounds": ["powerborne:mjolnir_grab"]
+  },
+  "mjolnir_hit": {
+    "sounds": ["powerborne:mjolnir_hit1", "powerborne:mjolnir_hit2"]
+  },
+  "mjolnir_fail": {
+    "sounds": ["powerborne:mjolnir_fail"]
+  },
+  "mjolnir_spin": {
+    "sounds": ["powerborne:mjolnir_spin"]
+  },
+  "lightning_loop": {
+    "sounds": ["powerborne:lightning_loop", "powerborne:lightning_loop_st", "powerborne:lightning_sparks_loop"]
+  },
+  "chain_lightning_hit": {
+    "sounds": ["powerborne:chain_lightning_hit"]
+  }
+}

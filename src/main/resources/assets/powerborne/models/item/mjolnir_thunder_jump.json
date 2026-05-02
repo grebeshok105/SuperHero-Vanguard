@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:item/generated",
+  "parent": "powerborne:item/mjolnir",
   "textures": {
-    "layer0": "powerborne:item/thunder_jump"
+    "0": "powerborne:models/mjolnir",
+    "particle": "powerborne:models/mjolnir"
   }
 }

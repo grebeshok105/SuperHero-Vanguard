@@ -18,6 +18,7 @@ import net.minecraft.particle.ParticleTypes;
 import net.minecraft.server.network.ServerPlayerEntity;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.sound.SoundCategory;
+import net.minecraft.sound.SoundEvents;
 import net.minecraft.text.Text;
 import net.minecraft.util.Hand;
 import net.minecraft.util.math.Box;
@@ -90,6 +91,7 @@ public final class ThorAbilityHandler {
         state.setLightningCharge(ThorConstants.MAX_CHARGE);
         spawnSparkCircle(player.getServerWorld(), player.getPos(), 28, 1.2D);
         player.getWorld().playSound(null, player.getX(), player.getY(), player.getZ(), PowerborneSounds.LIGHTNING_LOOP, SoundCategory.PLAYERS, 0.7F, 1.4F);
+        player.getWorld().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.BLOCK_BEACON_ACTIVATE, SoundCategory.PLAYERS, 0.35F, 1.8F);
     }
 
     private static void lightningBlast(ServerPlayerEntity player, ThorState state) {
@@ -123,6 +125,7 @@ public final class ThorAbilityHandler {
             entity.setVelocity(entity.getVelocity().add(push));
         }
         spawnSparkCircle(player.getServerWorld(), player.getPos(), 80, 4.0D);
+        player.getWorld().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.ENTITY_LIGHTNING_BOLT_THUNDER, SoundCategory.PLAYERS, 0.65F, 1.8F);
         state.setCooldown(ThorAbility.LIGHTNING_BURST, ThorConstants.BURST_COOLDOWN_TICKS);
     }
 
@@ -148,6 +151,7 @@ public final class ThorAbilityHandler {
         player.setVelocity(direction.multiply(1.4D).add(0.0D, 0.9D, 0.0D));
         player.velocityModified = true;
         spawnSparkCircle(player.getServerWorld(), player.getPos(), 48, 2.0D);
+        player.getWorld().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.ITEM_TRIDENT_THUNDER.value(), SoundCategory.PLAYERS, 0.7F, 1.35F);
         state.setCooldown(ThorAbility.THUNDER_JUMP, ThorConstants.THUNDER_JUMP_COOLDOWN_TICKS);
     }
 
@@ -161,6 +165,7 @@ public final class ThorAbilityHandler {
             }
             player.sendAbilitiesUpdate();
         }
+        player.getWorld().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.BLOCK_BEACON_POWER_SELECT, SoundCategory.PLAYERS, 0.35F, 1.4F);
     }
 
     private static void godMode(ServerPlayerEntity player, ThorState state) {
@@ -174,6 +179,7 @@ public final class ThorAbilityHandler {
         lightning.setChanneler(player);
         player.getWorld().spawnEntity(lightning);
         spawnSparkCircle(player.getServerWorld(), player.getPos(), 120, 4.0D);
+        player.getWorld().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.ENTITY_LIGHTNING_BOLT_THUNDER, SoundCategory.PLAYERS, 1.0F, 1.0F);
     }
 
     private static List<Entity> nearbyLiving(ServerPlayerEntity player, double radius) {

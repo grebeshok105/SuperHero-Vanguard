@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "powerborne",
+  "version": "${version}",
+  "name": "SuperHero Vanguard",
+  "description": "Standalone Fabric superhero mod inspired by Powerborne Heroes.",
+  "authors": [
+    "grebeshok105"
+  ],
+  "contact": {
+    "sources": "https://github.com/grebeshok105/SuperHero-Vanguard"
+  },
+  "license": "All-Rights-Reserved",
+  "icon": "assets/powerborne/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.grebeshok105.powerborne.Powerborne"
+    ],
+    "client": [
+      "com.grebeshok105.powerborne.client.PowerborneClient"
+    ]
+  },
+  "mixins": [
+    "powerborne.mixins.json",
+    {
+      "config": "powerborne.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": "*"
+  }
+}
